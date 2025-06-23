@@ -1,5 +1,3 @@
-# Proyecto Ciph3r-Test
-
 ## Requisitos
 Antes de comenzar, asegúrate de tener instalados los siguientes requisitos:
 - PHP >= 8.1
